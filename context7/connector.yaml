@@ -1,0 +1,6 @@
+id: "custom.context7"
+title: "Context7"
+description: "Fetch current, version-specific library documentation and code examples from Context7's index of 170k+ libraries, through its hosted MCP server."
+include_in_prompt: true
+require_auth: false
+aliases: ["Upstash Context7"]
