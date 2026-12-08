@@ -1,0 +1,6 @@
+id: "custom.deepwiki"
+title: "DeepWiki"
+description: "Read AI-generated wiki documentation and ask grounded questions about any public GitHub repository, without cloning it, through DeepWiki's hosted MCP server."
+include_in_prompt: true
+require_auth: false
+aliases: ["Cognition DeepWiki"]
